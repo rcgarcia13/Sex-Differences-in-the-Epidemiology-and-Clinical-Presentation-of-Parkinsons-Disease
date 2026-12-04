@@ -1,0 +1,11 @@
+Study,DA_exposure_percent,Include_in_moderator,Exposure_basis,Source_PDF,Source_location
+"Kovacs et al., 2016",51.52979066,Yes,Reported count,Kovacs et al 2016 - Impact of Sex on the Nonmotor Symptoms and the Health-Related Quality of Life in Parkinson's Disease.pdf,"Results, medication usage"
+"Markovic et al., 2020",41.50943396,Yes,Calculated from disjoint groups,Markovic et al 2020 - Dynamics of impulsive-compulsive behaviors in early Parkinson's disease a prospective study.pdf,"Table 1, baseline"
+"Giladi et al., 2007",59.67875648,Yes,Weighted published percentages,"Giladi et al 2007 - New onset heightened interest or drive for gambling, shopping, eating or sexual activity in patients with Parkinson's disease.pdf",Table 1
+"Antonini et al., 2017",78.01683817,Yes,Calculated from treatment categories,Antonini et al 2017 - ICARUS study prevalence and clinical features of impulse control disorders in Parkinson's disease.pdf,"Results, prevalence of ICDs by PD therapy; baseline"
+"Isaias et al., 2007",100,Yes,Inclusion criteria,Isaias et al 2007 - The relationship between impulsivity and impulse control disorders in Parkinson s.pdf,Abstract; Methods
+"Turcano et al., 2024",,No,Noncomparable timing,Turcano et al 2024 - Impulse control disorders and use of dopamine agonists in early onset Parkinson's disease..pdf,Results; Table 1
+"Szewczyk-Krolikowski et al., 2014",36.1,Yes,Reported percentage,Szewczyk-Krolikowski et al 2014 - The influence of age and gender on motor and non-motor features of early Parkinson's disease.pdf,"Table 2, PD medication"
+"Santos-Garcia et al., 2023",68.8,Yes,Reported percentage,Santos-Garcia et al 2023 - Sex Differences in Motor and Non-Motor Symptoms among Spanish Patients with Parkinson's Disease.pdf,Disease treatments table
+"Shin et al., 2017",,No,Not reported,Shin et al 2016 - Self-Reported Symptoms of Parkinson's Disease by Sex and Disease Duration.pdf,"Results, total sample characteristics"
+"Poletti et al., 2013",49.8136646,Yes,Reported whole-cohort count,"Poletti et al - A single-center, cross-sectional prevalence study of impulse control disorders in Parkinson disease association with dopaminergic drugs..pdf",Table 1

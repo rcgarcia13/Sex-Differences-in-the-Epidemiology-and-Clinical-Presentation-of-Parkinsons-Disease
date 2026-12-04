@@ -1,0 +1,11 @@
+Study,Age_basis,Reported_overall_mean_age_years,Source_cohort_N,Source_PDF_page,Source_PDF_filename
+"Solla et al., 2012",reported_cohort_mean,69.3,156,"PDF p.2, Table 1",Solla et al 2012 - Gender differences in motor and non-motor symptoms among Sardinian patients.pdf
+"Szewczyk-Krolikowski et al., 2014",reported_cohort_mean,67.9,490,"PDF p.2, Table 1",Szewczyk-Krolikowski et al 2014 - The influence of age and gender on motor and non-motor features of early Parkinson's disease.pdf
+"Hu et al., 2018",reported_cohort_mean,58.1,569,"PDF p.2, Table 1",Hu et al 2018 - Gender and onset age related-differences of non-motor symptoms and.pdf
+"Kovacs et al., 2016",reported_cohort_mean,66.9,621,"PDF p.3, Results",Kovacs et al 2016 - Impact of Sex on the Nonmotor Symptoms and the Health-Related Quality of Life in Parkinson's Disease.pdf
+"Chen et al., 2020",reported_cohort_mean,66.47,820,"PDF pp.3–4, Results and Table 2",Chen et al 2020 - Nonmotor symptoms of 820 Taiwanese patients with Parkinson's diseasean exploratory-comparative study.pdf
+"Abraham et al., 2023",reported_cohort_mean,69.08,199,"PDF pp.4–5, Participants and Table 1",Abraham et al 2023 - Gender differences in motor and non-motor symptoms in individuals with mild-moderate Parkinson's disease.pdf
+"Boccalini et al., 2022",calculated_from_sex_specific_means,,286,"PDF p.5, Table 1",Boccalini et al 2022 - Gender differences in dopaminergic system dysfunction in de novo Parkinson's disease clinical subtypes.pdf
+"Gao et al., 2015",reported_cohort_mean,60.85,311,"PDF p.3, Table 1",Gao et al 2015 - Sex differences in cognition among Chinese people with Parkinson's disease.pdf
+"San Luciano et al., 2017",reported_cohort_mean,66.17,759,"PDF p.3, Table 1 (IPD group)",San Luciano et al 2017 - Sex differences in LRRK2 G2019S and idiopathic Parkinson's Disease.pdf
+"Wu et al., 2020",calculated_from_sex_specific_means,,253,"PDF p.3, Table 1",Brain and Behavior - 2020 - Wu - Sex differences in underweight and body mass index in Chinese early de novo patients with.pdf

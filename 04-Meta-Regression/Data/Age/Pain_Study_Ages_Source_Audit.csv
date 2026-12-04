@@ -1,0 +1,17 @@
+Study,Age_basis,Published_cohort_mean_age_years,Published_cohort_N,Source_PDF_page,Source_PDF_filename
+"Yoritaka et al., 2013",reported_cohort_mean,67.7,1453,"PDF p.2, Table 1 (age); pp.2–3 methods and Table 2",Yoritaka et al 2013 - Motor and non-motor symptoms of 1453 patients with Parkinson's disease prevalence and risks.pdf
+"Szewczyk-Krolikowski et al., 2014",reported_cohort_mean,67.9,490,"PDF p.2, Table 1",Szewczyk-Krolikowski et al 2014 - The influence of age and gender on motor and non-motor features of early Parkinson's disease.pdf
+"Martinez-Martin et al., 2012",reported_mean_one_patient_cohort_discrepancy,64.43,951,"PDF p.3, Results and Table 1",Martinez-Martin et al 2012 - Gender-related differences in the burden of non-motor symptoms in Parkinson's disease.pdf
+"Picillo et al., 2013",reported_cohort_mean,61.3,200,"PDF p.3, Table 1","Picillo et al 2013 - Gender differences in non-motor symptoms in early, drug naıve.pdf"
+"Maeda et al., 2017",reported_cohort_mean,68.1,996,"PDF pp.2–3, Results and Table 1",Maeda et al 2017 - Clinical manifestations of nonmotor symptoms in 1021 Japanese Parkinson's disease patients from 35 medical centers.pdf
+"Defazio et al., 2017",reported_cohort_mean,68.3,321,"PDF pp.1–2, Abstract and Results",Defazio et al 2017 - Relationship between pain and motor and non-motor symptoms in Parkinson's disease.pdf
+"Alis et al., 2025",median_only,,93,"PDF p.3, Results and Table 1","Alis et al 2025 - Characterizing pain in Parkinson's disease types, predictors, and management implications.pdf"
+"Behari et al., 2020",reported_cohort_mean,64.34,119,"PDF p.2, Results",Behari et al 2020 - Pain Assessment in Indian Parkinson's Disease Patients Using King's Parkinson's Disease Pain Scale..pdf
+"Ozturk et al., 2017",reported_cohort_mean,65.2,113,"PDF p.3, Results §3.1","Ozturk et al 2017 - Chronic pain in Parkinson's disease Frequency, characteristics.pdf"
+"Marsala et al., 2010",reported_cohort_mean,69,106,"PDF p.3, Results","Marsala et al 2010 - Spontaneous pain, pain threshold, and pain tolerance in Parkinson's disease.pdf"
+"Li et al., 2022",calculated_from_complete_pain_groups,,452,"PDF p.3, Table 1",Li et all 2022 - Musculoskeletal Pain in Parkinson's Disease.pdf
+"Santos-Garcia et al., 2023",reported_cohort_mean,62.54,681,"PDF pp.2–4, Abstract and baseline Results",Santos-Garcia et al 2023 - Sex Differences in Motor and Non-Motor Symptoms among Spanish Patients with Parkinson's Disease.pdf
+"Durcan et al., 2019",reported_cohort_mean,66.4,154,"PDF p.3, Results/Table 1",Durcan et al 2019 - Prevalence and duration of non-motor symptoms in prodromal.pdf
+"Guo et al., 2013",reported_cohort_mean,61.6,522,"PDF p.2, Table 1",Guo et al 2013 - Gender and onset age-related features of non-motor symptoms of patients with Parkinson's disease--a study from Southwest China.pdf
+"Rai et al., 2022",reported_cohort_mean,60.14,102,"PDF pp.1–2, Abstract/Results",Rai et al 2022 - Pattern of Non Motor Symptoms in Parkinson’s Disease A Prospective Observational Study from a Tertiary Care Centre.pdf
+"Lee et al., 2024",reported_cohort_mean,64.58,210,"PDF p.4, Table 1",Int J of Nursing Practice - 2023 - Lee - Presentations of nonmotor symptoms by sex and onset age in people with Parkinson s.pdf

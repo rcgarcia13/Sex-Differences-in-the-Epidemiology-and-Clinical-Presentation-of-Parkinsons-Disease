@@ -1,0 +1,12 @@
+Study,Age_basis,Published_cohort_mean_age_years,Published_cohort_N,Source_PDF_page,Source_PDF_filename
+"Song et al., 2014",nonmatching_cohort,60.62,428,PDF p.3 (Table 1) and p.4 (Table 3),Song et al 2014 - Gender differences on motor and non-motor symptoms of de novo patients with early Parkinson's disease.pdf
+"Solla et al., 2012",reported_cohort_mean,69.3,156,PDF pp.2–3 (Table 1 and Results),Solla et al 2012 - Gender differences in motor and non-motor symptoms among Sardinian patients.pdf
+"Shin et al., 2017",reported_cohort_mean,69.7,141,PDF p.6 (Results),Shin et al 2016 - Self-Reported Symptoms of Parkinson's Disease by Sex and Disease Duration.pdf
+"Szewczyk-Krolikowski et al., 2014",reported_cohort_mean,67.9,490,PDF p.2 (Table 1),Szewczyk-Krolikowski et al 2014 - The influence of age and gender on motor and non-motor features of early Parkinson's disease.pdf
+"Martinez-Martin et al., 2012",reported_cohort_mean,64.43,950,PDF p.3 (Table 1),Martinez-Martin et al 2012 - Gender-related differences in the burden of non-motor symptoms in Parkinson's disease.pdf
+"Maeda et al., 2017",reported_cohort_mean,68.1,996,PDF p.3 (Table 1); p.2 (Results),Maeda et al 2017 - Clinical manifestations of nonmotor symptoms in 1021 Japanese Parkinson's disease patients from 35 medical centers.pdf
+"Kummer et al., 2011",reported_cohort_mean,56.9,87,PDF p.3 (Results),Kummer et al 2011 - Evaluation of fatigue in Parkinson's disease using the Brazilian version of Parkinson's Fatigue Scale.pdf
+"Bereau et al., 2022",calculated_from_complete_fatigue_groups,,197,PDF p.4 (Table 1),Bereau et al 2022 - Fatigue in de novo Parkinson's Disease Expanding the Neuropsychiatric Triad.pdf
+"Beiske et al., 2010",excluded_conflicting_published_mean,,176,PDF p.24 (Results); p.23 (Abstract),Beiske et al 2010 - Fatigue in Parkinson s disease  Prevalence and associated factors.pdf
+"Guo et al., 2013",reported_cohort_mean,61.6,522,PDF p.2 (Table 1),Guo et al 2013 - Gender and onset age-related features of non-motor symptoms of patients with Parkinson's disease--a study from Southwest China.pdf
+"Rai et al., 2022",reported_cohort_mean,60.14,102,PDF pp.1–2 (Abstract and Results),Rai et al 2022 - Pattern of Non Motor Symptoms in Parkinson’s Disease A Prospective Observational Study from a Tertiary Care Centre.pdf
