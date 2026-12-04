@@ -1,0 +1,15 @@
+﻿Study,Assessment_group,Instrument,Operational_definition,Source
+"Solla et al., 2012",Clinical diagnosis or history,Mini International Neuropsychiatric Interview (MINI),Psychiatric disorder diagnosed by MINI,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 2)
+"Shin et al., 2017",Symptom item or checklist,Study-specific 32-item self-reported PD symptoms checklist,Yes/no anxiety item,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 5)
+"Szewczyk-Krolikowski et al., 2014",Dedicated scale cutoff,Leeds SAA General anxiety scale,"Published binary anxiety percentages; Supplementary Table 7 lists ≥7, but exact numerical threshold was not independently confirmed from the main PDF.",Original PDF p. 5; targeted verification CHECKED; Supplementary Table 7
+"Durcan et al., 2019",Symptom item or checklist,NMSQuest yes/no item with retrospective symptom duration,Positive anxiety item with symptom duration exceeding duration since first motor symptom (prodromal anxiety).,Original PDF pp. 2–4; Table 2; Supplementary Table 7; operational definitions master
+"Shrestha et al., 2017",Dedicated scale cutoff,Generalized Anxiety Disorder scale (GAD-2),GAD-2 score >=3,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 3)
+"Sanchez-Martinez et al., 2019",Symptom item or checklist,NMSQuest,Affirmative anxiety item,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 2)
+"Picillo et al., 2013",Symptom item or checklist,NMSQuest,Affirmative response to anxiety item,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 2)
+"Maeda et al., 2017",Symptom item or checklist,MDS-UPDRS Part I anxious-mood item,Nonzero score on anxious-mood item,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 3)
+"Zhu et al., 2017",Dedicated scale cutoff,Hospital Anxiety and Depression Scale–Anxiety (HADS-A),Baseline HADS-A >=11,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 1)
+"Forbes et al., 2021",Clinical diagnosis or history,MINI-Plus with psychiatrist consultation,DSM-IV anxiety disorder or clinically significant anxiety disorder NOS.,Supplementary Table 7; original PDF p. 2 per verified matrix
+"Cui et al., 2017",Dedicated scale cutoff,Hamilton Anxiety Rating Scale (HARS); medication history,HARS ≥13 (12/13 cutoff); anxiety-specific treatment also counted.,Supplementary Table 7; original PDF p. 2 per verified matrix
+"Khedr et al., 2020",Clinical diagnosis or history,SCID-CV (Arabic); HAM-A severity rating,DSM-IV-TR diagnosis; HAM-A >13 described as clinically significant; HAM-A used to score severity.,Khedr original PDF pp. 1–2; Supplementary Table 7 and verified matrix
+"Rai et al., 2022",Symptom item or checklist,Study-specific nonmotor symptom questionnaire,Yes/no anxiety item,Supplementary Table 7; verified Instrument_Age_QC matrix (Original PDF p. 1)
+"Lee et al., 2024",Symptom item or checklist,Korean Non-Motor Symptoms Questionnaire (NMSQuest),"Yes to feeling anxious, frightened, or panicky","Original PDF p.6, Table 3; Methods p.3"
