@@ -1,0 +1,5 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,6,Incidence,1,Global,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,3.89072624878e-05,4.39632347251e-05,3.33129591975e-05
+1,All Population,6,Incidence,1,Global,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.37636319543e-05,2.7205654367e-05,2.03714098654e-05
+1,All Population,6,Incidence,1,Global,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,18.66429705223,20.557368440610002,16.90048191383
+1,All Population,6,Incidence,1,Global,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,12.24735676443,13.776730537319999,10.93074184796

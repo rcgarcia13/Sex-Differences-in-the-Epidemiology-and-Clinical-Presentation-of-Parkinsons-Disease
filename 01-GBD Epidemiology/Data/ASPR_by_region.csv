@@ -1,0 +1,25 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,5,Prevalence,44564,Region of the Americas,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0024171969688835,0.0027125779804445,0.0021532121538034
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.00147061042481,0.0016991977601387,0.001284613460552
+1,All Population,5,Prevalence,44564,Region of the Americas,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,226.86466196613003,254.2728267518,201.83769331110997
+1,All Population,5,Prevalence,44564,Region of the Americas,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,141.07105004362,163.06405962237,123.52199129187
+1,All Population,5,Prevalence,44566,European Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0018560788457577,0.0020571106852396,0.0017010213228931
+1,All Population,5,Prevalence,44566,European Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0011239957637659,0.0012404724747265,0.0010089293147248
+1,All Population,5,Prevalence,44566,European Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,170.97795042984998,189.10648634086002,156.42466265944
+1,All Population,5,Prevalence,44566,European Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,106.39899543456998,117.92197279092,95.95270459969001
+1,All Population,5,Prevalence,44565,South-East Asia Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0008498138679363,0.0010167837431678,0.0007094314490455
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0006981361288091,0.0008379224342359,0.0005772904246786
+1,All Population,5,Prevalence,44565,South-East Asia Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,82.11665065215999,97.79646670538,68.41042295871
+1,All Population,5,Prevalence,44565,South-East Asia Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,68.62682813076,82.25197523786001,56.67957749501
+1,All Population,5,Prevalence,44568,Western Pacific Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0015793083895573,0.00193844846737,0.0013112334138898
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0012452361383395,0.001508709789421,0.0010218812310029
+1,All Population,5,Prevalence,44568,Western Pacific Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,148.93880801719,182.05811433194,123.35170000936
+1,All Population,5,Prevalence,44568,Western Pacific Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,119.87697530827,145.14675448097,98.51601635805999
+1,All Population,5,Prevalence,44563,African Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.000745517501363,0.0008633964792874,0.0006316192833323
+1,All Population,5,Prevalence,44563,African Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0004594136043473,0.0005352550360398,0.000386495156071
+1,All Population,5,Prevalence,44563,African Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,73.07774567001,84.77352611465,62.125009615459994
+1,All Population,5,Prevalence,44563,African Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,45.393299583570005,52.91528091503,38.1753420509
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0017613013110487,0.0020506205423733,0.0014947632213905
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,0.0010802671404813,0.0012736134511999,0.0009149135096333
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,168.90122878033,196.91706356358003,143.72009259571
+1,All Population,5,Prevalence,44567,Eastern Mediterranean Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,105.32492156839,124.03929193227,89.19942972714

@@ -1,0 +1,25 @@
+population_group_id,population_group_name,measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,metric_id,metric_name,year,val,upper,lower
+1,All Population,6,Incidence,44568,Western Pacific Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,4.03355397366e-05,4.71020924042e-05,3.36641893807e-05
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.80759254099e-05,3.32415737157e-05,2.31265873113e-05
+1,All Population,6,Incidence,44568,Western Pacific Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,17.84486975644,20.48847751681,15.49623872644
+1,All Population,6,Incidence,44568,Western Pacific Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,12.7292766261,14.73704094353,11.03382859479
+1,All Population,6,Incidence,44565,South-East Asia Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.72197676894e-05,3.1719074197e-05,2.19222363317e-05
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,1.82855619319e-05,2.13045788748e-05,1.49871257655e-05
+1,All Population,6,Incidence,44565,South-East Asia Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,12.01791170431,13.59182903171,10.664211120800001
+1,All Population,6,Incidence,44565,South-East Asia Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,9.00402096442,10.16801104889,7.98211890699
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,4.18189363151e-05,5.01448053607e-05,3.3268738921e-05
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.45412763383e-05,2.93336864538e-05,1.96471856517e-05
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,19.7266426056,22.49266018286,17.47842181923
+1,All Population,6,Incidence,44567,Eastern Mediterranean Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,12.48613178535,14.39351911314,11.03093931335
+1,All Population,6,Incidence,44563,African Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.09824583384e-05,2.43223514083e-05,1.72098709837e-05
+1,All Population,6,Incidence,44563,African Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,1.34245997152e-05,1.55751727885e-05,1.12037306107e-05
+1,All Population,6,Incidence,44563,African Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,11.3021111643,12.54332664777,10.211685058150001
+1,All Population,6,Incidence,44563,African Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,7.69909624342,8.55432464884,6.94918052673
+1,All Population,6,Incidence,44564,Region of the Americas,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,4.72088670047e-05,5.27821622388e-05,4.11939471051e-05
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.59614746635e-05,2.92285185757e-05,2.23021099734e-05
+1,All Population,6,Incidence,44564,Region of the Americas,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,26.95660627094,29.65247130232,24.52064116463
+1,All Population,6,Incidence,44564,Region of the Americas,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,15.938805258239999,17.749209932150002,14.31658854067
+1,All Population,6,Incidence,44566,European Region,1,Male,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,4.46799327094e-05,5.01574834331e-05,3.83826442956e-05
+1,All Population,6,Incidence,44566,European Region,2,Female,27,Age-standardized,544,Parkinson's disease,2,Percent,2023,2.36919958439e-05,2.68207555106e-05,2.03794431554e-05
+1,All Population,6,Incidence,44566,European Region,1,Male,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,20.96376946582,22.49047581064,19.6584289845
+1,All Population,6,Incidence,44566,European Region,2,Female,27,Age-standardized,544,Parkinson's disease,3,Rate,2023,12.18469598478,13.265702573579999,11.305043752609999
