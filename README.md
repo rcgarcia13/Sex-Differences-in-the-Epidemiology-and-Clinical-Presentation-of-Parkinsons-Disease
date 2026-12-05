@@ -34,7 +34,7 @@ Forest-plot generation requires `meta` version 9.0-0 or later. Download or clone
 | Analysis | Working directory within analysis folder |
 | --- | --- |
 | GBD | `Data/` (run scripts in `Scripts/`) |
-| Primary meta-analyses | `Data/` (run the nine analysis scripts in `Script/`; `Forest_Plot.R` is already in `Data/`) |
+| Primary meta-analyses | `Data/` |
 | Multiple comparisons | Analysis folder root (run `Script/Holm_Bonferroni.R`) |
 | Meta-regression | `Scripts/Age/`, `Scripts/Dopamine Agonist/`, or the outcome-specific subfolder in `Scripts/Disease Duration/` |
 | Assessment-method subgroups | `Script/` |
